@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary, Alice!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@400;700&family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #faf5ff; /* A very light purple */
+        }
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .thai-font {
+            font-family: 'Noto Sans Thai', sans-serif;
+        }
+        .heart-bg {
+            /* Changed fill color in SVG to light purple */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50,90 C-20,40 20,10 50,40 C80,10 120,40 50,90 Z' fill='%23f3e8ff'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+            background-size: 400px;
+            opacity: 0.15;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+        .card {
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(168, 85, 247, 0.2); /* Purple border */
+        }
+        .fade-in {
+            animation: fadeInAnimation 1.5s ease-in-out forwards;
+        }
+        @keyframes fadeInAnimation {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        .highlight-love {
+            background-color: rgba(168, 85, 247, 0.1);
+            padding: 0.2rem 0.5rem;
+            border-radius: 0.5rem;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #9333ea; /* Purple 600 */
+            text-shadow: 0 0 5px rgba(168, 85, 247, 0.2);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <div class="heart-bg"></div>
+    <div class="container mx-auto p-4 sm:p-8 max-w-4xl relative z-10">
+
+        <!-- Header -->
+        <header class="text-center mb-12 fade-in">
+            <!-- Changed text-pink-500 to text-purple-500 -->
+            <h1 class="title-font text-4xl sm:text-6xl font-bold text-purple-500">Happy Anniversary</h1>
+            <p class="text-lg sm:text-xl text-gray-600 mt-2">My Dearest Ei Ei Phyo Naing (Alice)</p>
+        </header>
+
+        <!-- Time Counter -->
+        <section class="mb-12 fade-in" style="animation-delay: 0.2s;">
+            <div class="card rounded-2xl shadow-lg p-6 text-center">
+                <!-- Changed text-pink-600 to text-purple-600 -->
+                <h2 class="title-font text-2xl sm:text-3xl font-semibold text-purple-600 mb-4">Our Journey Together</h2>
+                <!-- Changed text-pink-500 to text-purple-500 and bg-pink-50 to bg-purple-50 -->
+                <div id="time-counter" class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-purple-500">
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <div id="days" class="text-4xl font-bold">0</div>
+                        <div class="text-sm">Days</div>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <div id="hours" class="text-4xl font-bold">0</div>
+                        <div class="text-sm">Hours</div>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <div id="minutes" class="text-4xl font-bold">0</div>
+                        <div class="text-sm">Minutes</div>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <div id="seconds" class="text-4xl font-bold">0</div>
+                        <div class="text-sm">Seconds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- My Letter to You -->
+        <section class="mb-12 fade-in" style="animation-delay: 0.4s;">
+            <div class="card rounded-2xl shadow-lg p-6 sm:p-8">
+                <h2 class="title-font text-2xl sm:text-3xl font-semibold text-purple-600 mb-4">How I Love You</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    My dearest Alice, it feels like just yesterday that our journey began, and yet here we are. These past months have been some of the most beautiful and happiest moments of my life. Every day with you is a gift I cherish more than words can say.
+                </p>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    You've brought so much light and laughter into my world. I love the way your eyes sparkle when you smile, the sound of your laugh, and the kindness you show to everyone around you. You make me a better person, and you inspire me every single day. Being with you feels like coming home.
+                </p>
+                <p class="text-gray-700 leading-relaxed">
+                    Thank you for your love, your patience, and for all the little moments that have become my favorite memories. I can't wait to see what the future holds for us. I love you more than you'll ever know. <span class="highlight-love">I Love You</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Memories -->
+        <section class="mb-12 fade-in" style="animation-delay: 0.6s;">
+            <h2 class="title-font text-2xl sm:text-3xl font-semibold text-purple-600 mb-4 text-center">Our Memories</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <!-- Photo 1 -->
+                <div class="card rounded-2xl shadow-lg p-4 text-center transform hover:scale-105 transition-transform duration-300">
+                    <!-- Updated placeholder colors to purple theme -->
+                    <img src="https://placehold.co/400x400/e9d5ff/9333ea?text=Our+First+Photo" alt="Our first photo together" class="rounded-lg mb-3 w-full h-auto" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e9d5ff/9333ea?text=Image+Not+Found';">
+                    <p class="text-gray-600 text-sm font-semibold">Our First Photo</p>
+                </div>
+                <!-- Photo 2 -->
+                <div class="card rounded-2xl shadow-lg p-4 text-center transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/400x400/e9d5ff/9333ea?text=That+Funny+Moment" alt="A funny moment we shared" class="rounded-lg mb-3 w-full h-auto" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e9d5ff/9333ea?text=Image+Not+Found';">
+                    <p class="text-gray-600 text-sm font-semibold">That Funny Moment</p>
+                </div>
+                <!-- Photo 3 -->
+                <div class="card rounded-2xl shadow-lg p-4 text-center transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/400x400/e9d5ff/9333ea?text=My+Favorite+Smile" alt="My favorite smile of yours" class="rounded-lg mb-3 w-full h-auto" onerror="this.onerror=null;this.src='https://placehold.co/400x400/e9d5ff/9333ea?text=Image+Not+Found';">
+                    <p class="text-gray-600 text-sm font-semibold">My Favorite Smile</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quotes & Proverbs -->
+        <section class="fade-in" style="animation-delay: 0.8s;">
+             <h2 class="title-font text-2xl sm:text-3xl font-semibold text-purple-600 mb-4 text-center">Words of Love</h2>
+            <div class="card rounded-2xl shadow-lg p-6 sm:p-8 space-y-6">
+                <!-- Changed border-pink-300 to border-purple-300 -->
+                <blockquote class="text-center border-l-4 border-purple-300 pl-4 italic">
+                    <p class="text-gray-700">"Whatever our souls are made of, hers and mine are the same."</p>
+                    <cite class="text-sm text-gray-500 not-italic">- Emily Brontë</cite>
+                </blockquote>
+                <blockquote class="text-center border-l-4 border-purple-300 pl-4 italic">
+                    <p class="text-gray-700">"To love and be loved is to feel the sun from both sides."</p>
+                    <cite class="text-sm text-gray-500 not-italic">- David Viscott</cite>
+                </blockquote>
+                 <blockquote class="text-center border-l-4 border-purple-300 pl-4 italic">
+                    <p class="text-gray-700">"In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."</p>
+                    <cite class="text-sm text-gray-500 not-italic">- Maya Angelou</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 fade-in" style="animation-delay: 1s;">
+            <p class="text-purple-500">Forever and always, yours.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // --- Anniversary Date Configuration ---
+        // Date: 12 Aug 2025
+        // Note: Month is 0-indexed in JavaScript (0 = Jan, 7 = Aug)
+        const anniversaryDate = new Date(2025, 7, 12); 
+
+        function updateCounter() {
+            const now = new Date();
+            // Calculate difference (Time since anniversary start)
+            const difference = now - anniversaryDate;
+
+            // If the date is in the future, show 0s
+            if (difference < 0) {
+                document.getElementById('days').innerText = 0;
+                document.getElementById('hours').innerText = 0;
+                document.getElementById('minutes').innerText = 0;
+                document.getElementById('seconds').innerText = 0;
+                return;
+            }
+
+            const totalSeconds = Math.floor(difference / 1000);
+            const totalMinutes = Math.floor(totalSeconds / 60);
+            const totalHours = Math.floor(totalMinutes / 60);
+            const totalDays = Math.floor(totalHours / 24);
+
+            const seconds = totalSeconds % 60;
+            const minutes = totalMinutes % 60;
+            const hours = totalHours % 24;
+            
+            document.getElementById('days').innerText = totalDays;
+            document.getElementById('hours').innerText = hours;
+            document.getElementById('minutes').innerText = minutes;
+            document.getElementById('seconds').innerText = seconds;
+        }
+
+        setInterval(updateCounter, 1000);
+        updateCounter();
+    </script>
+
+</body>
+</html>
